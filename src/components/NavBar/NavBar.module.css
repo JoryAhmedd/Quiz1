@@ -1,0 +1,25 @@
+.head {
+    background-color: var(--color-four);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 99999;
+}
+
+.jo {
+    font-size: 40px;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.links {
+    display: flex;
+    gap: 10px;
+    margin: 15px;
+    font-size: 20px;
+}
+
+a:hover {
+    color: var(--color-three);
+}
